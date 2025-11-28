@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Tailwind-style dots */
+.slick-dots li button:before {
+  @apply text-blue-500 text-lg;
+}
+
+.slick-dots li.slick-active button:before {
+  @apply text-blue-700;
+}
